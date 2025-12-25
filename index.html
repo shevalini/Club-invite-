@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sports Club Invitation</title>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:Segoe UI,sans-serif;}
+        body{
+            min-height:100vh;
+            background:url('https://images.unsplash.com/photo-1546519638-68e109498ffc') no-repeat center/cover;
+            color:white;overflow-x:hidden;
+        }
+        body::before{
+            content:'';position:fixed;top:0;left:0;width:100%;height:100%;
+            background:rgba(0,0,0,0.6);z-index:-1;
+        }
+        header{text-align:center;padding:40px;}
+        header h1{font-size:3rem;color:#ffcc00;animation:glow 2s infinite alternate;}
+        @keyframes glow{from{text-shadow:0 0 10px #ffcc00;}to{text-shadow:0 0 30px #ff6600;}}
+        section{max-width:900px;margin:40px auto;padding:30px;background:rgba(0,0,0,0.7);border-radius:15px;}
+        section h2{text-align:center;color:#ffcc00;margin-bottom:20px;}
+        section p{text-align:center;line-height:1.7;}
+        .prize{text-align:center;margin-top:30px;}
+        .prize img{width:150px;animation:bounce 2s infinite;}
+        @keyframes bounce{0%,100%{transform:translateY(0);}50%{transform:translateY(-20px);}}
+        .glitter{position:fixed;top:-10px;width:6px;height:6px;background:gold;border-radius:50%;animation:fall linear infinite;}
+        @keyframes fall{to{transform:translateY(110vh);opacity:0;}}
+        footer{text-align:center;padding:20px;background:rgba(0,0,0,0.7);}
+    </style>
+</head>
+<body>
+<header>
+    <h1>🏀 Welcome to the Sports Club 🏀</h1>
+    <p>Invitation for 1st Year Students</p>
+</header>
+<section>
+    <h2>Why Join the Sports Club?</h2>
+    <p>Improve fitness, teamwork, leadership and win exciting prizes.</p>
+    <div class="prize">
+        <img src="https://cdn-icons-png.flaticon.com/512/2583/2583344.png">
+        <h3>Exciting Prizes Await 🏆</h3>
+    </div>
+</section>
+<footer>© College Sports Club</footer>
+<script>
+for(let i=0;i<50;i++){
+ let g=document.createElement('div');
+ g.className='glitter';
+ g.style.left=Math.random()*100+'vw';
+ g.style.animationDuration=(2+Math.random()*3)+'s';
+ document.body.appendChild(g);
+}
+</script>
+</body>
+</html>
